@@ -1,5 +1,5 @@
 use std::sync::mpsc;
 
 fn main() {
-    let (tx, rx) = mpsc::channel();
+  let (tx, rx) = mpsc::channel();
 }

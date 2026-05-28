@@ -1,2 +1,1 @@
-fn generic<T>(t: T) {
-}
+fn generic<T>(t: T) {}

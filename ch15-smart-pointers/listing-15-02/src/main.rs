@@ -1,6 +1,6 @@
 enum List {
-    Cons(i32, List),
-    Nil,
+  Cons(i32, List),
+  Nil,
 }
 
 fn main() {}

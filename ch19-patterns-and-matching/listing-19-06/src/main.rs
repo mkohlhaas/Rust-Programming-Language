@@ -1,5 +1,5 @@
 fn foo(x: i32) {
-    // code goes here
+  // code goes here
 }
 
 fn main() {}

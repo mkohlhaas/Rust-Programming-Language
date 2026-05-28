@@ -1,5 +1,5 @@
 fn main() {
-    let hello = "Здравствуйте";
+  let hello = "Здравствуйте";
 
-    let s = &hello[0..1];
+  let s = &hello[0..1];
 }

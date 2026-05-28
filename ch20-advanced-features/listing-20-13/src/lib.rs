@@ -1,5 +1,5 @@
 pub trait Iterator {
-    type Item;
+  type Item;
 
-    fn next(&mut self) -> Option<Self::Item>;
+  fn next(&mut self) -> Option<Self::Item>;
 }

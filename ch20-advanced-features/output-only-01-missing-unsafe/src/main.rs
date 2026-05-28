@@ -1,5 +1,5 @@
 fn main() {
-    unsafe fn dangerous() {}
+  unsafe fn dangerous() {}
 
-    dangerous();
+  dangerous();
 }

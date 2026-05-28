@@ -1,7 +1,7 @@
 fn main() {
-    print!("forever ");
+  print!("forever ");
 
-    loop {
-        print!("and ever ");
-    }
+  loop {
+    print!("and ever ");
+  }
 }

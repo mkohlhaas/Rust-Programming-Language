@@ -1,9 +1,9 @@
 fn main() {
-    println!("Hello, world!");
+  println!("Hello, world!");
 
-    another_function();
+  another_function();
 }
 
 fn another_function() {
-    println!("Another function.");
+  println!("Another function.");
 }

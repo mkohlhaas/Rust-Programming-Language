@@ -1,5 +1,5 @@
 fn main() {
-    let x = 5 else {
-        return;
-    };
+  let x = 5 else {
+    return;
+  };
 }

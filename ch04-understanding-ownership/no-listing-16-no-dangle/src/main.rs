@@ -1,9 +1,9 @@
 fn main() {
-    let string = no_dangle();
+  let string = no_dangle();
 }
 
 fn no_dangle() -> String {
-    let s = String::from("hello");
+  let s = String::from("hello");
 
-    s
+  s
 }

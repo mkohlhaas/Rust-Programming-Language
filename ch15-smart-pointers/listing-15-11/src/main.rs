@@ -1,5 +1,5 @@
 fn hello(name: &str) {
-    println!("Hello, {name}!");
+  println!("Hello, {name}!");
 }
 
 fn main() {}

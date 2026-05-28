@@ -1,3 +1,3 @@
 pub trait Iterator<T> {
-    fn next(&mut self) -> Option<T>;
+  fn next(&mut self) -> Option<T>;
 }

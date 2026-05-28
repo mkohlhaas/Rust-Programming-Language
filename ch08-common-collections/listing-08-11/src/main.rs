@@ -1,3 +1,3 @@
 fn main() {
-    let mut s = String::new();
+  let mut s = String::new();
 }

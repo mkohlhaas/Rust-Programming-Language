@@ -1,4 +1,4 @@
 fn main() {
-    let s1 = String::from("hi");
-    let h = s1[0];
+  let s1 = String::from("hi");
+  let h = s1[0];
 }

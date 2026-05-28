@@ -1,4 +1,4 @@
 fn main() {
-    let mut spaces = "   ";
-    spaces = spaces.len();
+  let mut spaces = "   ";
+  spaces = spaces.len();
 }

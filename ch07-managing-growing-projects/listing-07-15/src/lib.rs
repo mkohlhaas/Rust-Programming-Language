@@ -2,9 +2,9 @@ use std::fmt;
 use std::io;
 
 fn function1() -> fmt::Result {
-    Ok(())
+  Ok(())
 }
 
 fn function2() -> io::Result<()> {
-    Ok(())
+  Ok(())
 }

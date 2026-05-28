@@ -1,4 +1,4 @@
 fn main() {
-    let mut s = String::from("lo");
-    s.push('l');
+  let mut s = String::from("lo");
+  s.push('l');
 }

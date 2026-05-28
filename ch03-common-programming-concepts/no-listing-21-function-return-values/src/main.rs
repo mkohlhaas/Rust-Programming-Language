@@ -1,9 +1,9 @@
 fn five() -> i32 {
-    5
+  5
 }
 
 fn main() {
-    let x = five();
+  let x = five();
 
-    println!("The value of x is: {x}");
+  println!("The value of x is: {x}");
 }
