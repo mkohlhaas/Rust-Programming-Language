@@ -1,3 +1,4 @@
+#![allow(dead_code)]
 pub trait Summary {
   fn summarize(&self) -> String;
 }
@@ -28,23 +29,23 @@ impl Summary for SocialPost {
   }
 }
 
-fn returns_summarizable(switch: bool) -> impl Summary {
+// fn returns_summarizable(switch: bool) -> impl Summary {
+fn returns_summarizable(switch: bool) -> Box<dyn Summary> {
   if switch {
-    NewsArticle {
+    Box::new(NewsArticle {
       headline: String::from("Penguins win the Stanley Cup Championship!"),
       location: String::from("Pittsburgh, PA, USA"),
       author: String::from("Iceburgh"),
       content: String::from(
-        "The Pittsburgh Penguins once again are the best \
-                 hockey team in the NHL.",
+        "The Pittsburgh Penguins once again are the best hockey team in the NHL.",
       ),
-    }
+    })
   } else {
-    SocialPost {
+    Box::new(SocialPost {
       username: String::from("horse_ebooks"),
       content: String::from("of course, as you probably already know, people"),
       reply: false,
       repost: false,
-    }
+    })
   }
 }
